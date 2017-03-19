@@ -22,7 +22,7 @@ Speed Up Rapid Features. Feature Recognition based on SIFT, but much faster
 Basic stuff in MATLAB machine learning tools
 
 ### General framework
-**> extract features from set of images > train classifier > fitcesoc**
+- *> extract features from set of images > train classifier > fitcesoc*
 
 
 ### Functions 
@@ -30,6 +30,8 @@ Basic stuff in MATLAB machine learning tools
 2 bagOfFeatures
 
 ## NVidia GPU 
+
+
 
 
 

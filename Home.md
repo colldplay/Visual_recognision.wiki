@@ -10,6 +10,7 @@ Convolutional neural networks
 ### SURF
 Speed Up Rapid Features. Feature Recognition based on SIFT, but much faster
 ### Bag Of Features
+K-means clustering. Derived from Bag of Words. Obtain numerous different features from pictures (faces, eyes, objects) and determine the probability distribution when analyzing a new image.
 
 ## Open_CV
 

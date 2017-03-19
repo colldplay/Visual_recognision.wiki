@@ -31,8 +31,7 @@ Basic stuff in MATLAB machine learning tools
 
 ## NVidia GPU 
 
-
-
+[[GPU SURF document|https://github.com/colldplay/Deep_learning/blob/master/GPU_SURF.pdf]]
 
 
 

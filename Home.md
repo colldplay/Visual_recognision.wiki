@@ -3,7 +3,7 @@
 
 ## General 
 
-This describes general basics of the Deep learning and its tools . 
+This describes the basics of the Deep learning and its tools. 
 ___
 ### CNN
 Convolutional neural networks 
@@ -11,6 +11,14 @@ Convolutional neural networks
 Speed Up Rapid Features. Feature Recognition based on SIFT, but much faster
 ### Bag Of Features
 K-means clustering. Derived from Bag of Words. Obtain numerous different features from pictures (faces, eyes, objects) and determine the probability distribution when analyzing a new image.
+
+## Edge Detection
+Very relevant ot UAV and other autonomous systems
+### Phase strech transform (PST)
+The output of the transform is the phase in the spatial domain. The main step is the 2-D phase function (PST phase kernel) which is typically applied in the frequency domain. The amount of phase applied to the image is frequency dependent with higher amount of phase applied to higher frequency features of the image. Since sharp transitions, such as edges and corners, contain higher frequencies, PST emphasizes the edge information. 
+[[https://upload.wikimedia.org/wikipedia/commons/7/7a/PST_edge_detection_on_lightbulb_image.jpg width = "300"]]
+
+[UCLA_LAB_PST](https://github.com/JalaliLabUCLA/Image-feature-detection-using-Phase-Stretch-Transform)
 
 ## Open_CV
 

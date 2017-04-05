@@ -18,7 +18,15 @@ Very relevant ot UAV and other autonomous systems
 The output of the transform is the phase in the spatial domain. The main step is the 2-D phase function (PST phase kernel) which is typically applied in the frequency domain. The amount of phase applied to the image is frequency dependent with higher amount of phase applied to higher frequency features of the image. Since sharp transitions, such as edges and corners, contain higher frequencies, PST emphasizes the edge information. 
 
 <img src = https://github.com/colldplay/Deep_learning/blob/master/image29.png width = "900" >
-<img src = https://github.com/colldplay/Deep_learning/blob/master/Horizon_1.png width = "1000" >
+<img src = https://github.com/colldplay/Deep_learning/blob/master/Horizon_1.png width = "1100" >
+
+<img src = https://github.com/colldplay/Deep_learning/blob/master/Horizon_2.png width = "1000" >
+
+Parameters that can be adjusted:
+
+1. LPF parameter
+2. PST Kernel Phase stregth
+3. PST Kernel Warp strength
 
 
 - Matlab scripts from UCLA lab: [UCLA_LAB_PST](https://github.com/JalaliLabUCLA/Image-feature-detection-using-Phase-Stretch-Transform)

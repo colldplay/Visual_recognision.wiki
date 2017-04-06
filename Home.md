@@ -3,7 +3,7 @@
 
 ## General 
 
-This describes the basics of the Deep learning and its tools. 
+This describes the basics of visual recognision algorithms and other usefull tools. 
 ___
 ### CNN
 Convolutional neural networks 

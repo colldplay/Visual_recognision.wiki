@@ -36,6 +36,16 @@ Parameters that can be adjusted:
 
 ## ROS
 
+Describes ROS nodes that use visual odometry for localization and mapping.
+
+### RTAB-Map 
+
+Can be used for handheld mapping with Kinect One. [http://wiki.ros.org/rtabmap_ros]
+
+### ORB_SLAM
+
+Good for SLAM with drones. [https://github.com/raulmur/ORB_SLAM2]
+
 
 ## MATLAB
 

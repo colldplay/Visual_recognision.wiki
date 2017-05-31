@@ -3,7 +3,7 @@
 
 ## General 
 
-This describes the basics of visual recognition algorithms, convolutional neural networks, visual servoing techniques and other useful tools. 
+The following describes the basics of visual recognition algorithms, convolutional neural networks, visual servoing techniques and other useful tools. 
 ___
 ### CNN
 Convolutional neural networks 

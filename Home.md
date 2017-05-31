@@ -35,7 +35,7 @@ Parameters that can be adjusted:
 
 Control calculations performed in 2D space to minimise computational load
 
-## Software ans hardware tools
+## Software and hardware tools
 
 ### Open_CV
 

@@ -1,21 +1,16 @@
-# **Deep Learning algorithms and tools**
+# **Visual recognition algorithms and tools**
 
 
 ## General 
 
-This describes the basics of visual recognision algorithms and other usefull tools. 
+This describes the basics of visual recognition algorithms, convolutional neural networks, visual servoing techniques and other useful tools. 
 ___
 ### CNN
 Convolutional neural networks 
 ### SURF
 Speed Up Rapid Features. Feature Recognition based on SIFT, but much faster
 ### Bag Of Features
-K-means clustering. Derived from Bag of Words. Obtain numerous different features from pictures (faces, eyes, objects) and determine the probability distribution when analyzing a new image.
-
-### Image based visual servoing (IBVS)
-
-Control calculations performed in 2D space to minimise computational laod
-
+K-means clustering. Derived from Bag of Words. Obtain numerous different features from pictures (faces, eyes, objects) and determine the probability distribution when analysing a new image.
 
 ### Phase strech transform (PST)
 The output of the transform is the phase in the spatial domain. The main step is the 2-D phase function (PST phase kernel) which is typically applied in the frequency domain. The amount of phase applied to the image is frequency dependent with higher amount of phase applied to higher frequency features of the image. Since sharp transitions, such as edges and corners, contain higher frequencies, PST emphasizes the edge information. 
@@ -34,10 +29,18 @@ Parameters that can be adjusted:
 
 - Matlab scripts from UCLA lab: [UCLA_LAB_PST](https://github.com/JalaliLabUCLA/Image-feature-detection-using-Phase-Stretch-Transform)
 
-## Open_CV
+## Visual servoing
+
+### Image based visual servoing (IBVS)
+
+Control calculations performed in 2D space to minimise computational load
+
+## Software ans hardware tools
+
+### Open_CV
 
 
-## ROS
+### ROS
 
 Describes ROS nodes that use visual odometry for localization and mapping.
 
@@ -50,19 +53,19 @@ Can be used for handheld mapping with Kinect One. http://wiki.ros.org/rtabmap_ro
 Good for SLAM with drones. https://github.com/raulmur/ORB_SLAM2
 
 
-## MATLAB
+### MATLAB
 
 Basic stuff in MATLAB machine learning tools
 
-### General framework
+#### General framework
 - *> extract features from set of images > train classifier > fitcesoc*
 
 
-### Functions 
+#### Functions 
 1 imds - image database tool
 2 bagOfFeatures
 
-## NVidia GPU 
+### NVidia GPU 
 
 [[GPU SURF document|https://github.com/colldplay/Deep_learning/blob/master/GPU_SURF.pdf]]
 

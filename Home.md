@@ -12,8 +12,11 @@ Speed Up Rapid Features. Feature Recognition based on SIFT, but much faster
 ### Bag Of Features
 K-means clustering. Derived from Bag of Words. Obtain numerous different features from pictures (faces, eyes, objects) and determine the probability distribution when analyzing a new image.
 
-## Edge Detection
-Very relevant ot UAV and other autonomous systems
+### Image based visual servoing (IBVS)
+
+Control calculations performed in 2D space to minimise computational laod
+
+
 ### Phase strech transform (PST)
 The output of the transform is the phase in the spatial domain. The main step is the 2-D phase function (PST phase kernel) which is typically applied in the frequency domain. The amount of phase applied to the image is frequency dependent with higher amount of phase applied to higher frequency features of the image. Since sharp transitions, such as edges and corners, contain higher frequencies, PST emphasizes the edge information. 
 

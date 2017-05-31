@@ -33,6 +33,10 @@ Parameters that can be adjusted:
 
 ### Image based visual servoing (IBVS)
 
+### Visp 
+C++ visual servoing library. Available in ROS (https://visp.inria.fr/)
+
+
 Control calculations performed in 2D space to minimise computational load
 
 ## Software and hardware tools

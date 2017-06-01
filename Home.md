@@ -1,9 +1,9 @@
-# **Visual recognition algorithms and tools**
+# **Visual recognition methods, algorithms and tools**
 
 
 ## General 
 
-The following describes the basics of visual recognition algorithms, convolutional neural networks, visual servoing techniques and other useful tools. 
+The following describes the basics of visual recognition algorithms, convolutional neural networks, visual servoing techniques and different methods used. 
 ___
 ### CNN
 Convolutional neural networks 
@@ -39,7 +39,7 @@ C++ visual servoing library. Available in ROS (https://visp.inria.fr/)
 
 Control calculations performed in 2D space to minimise computational load
 
-## Software and hardware tools
+## Software tools
 
 ### Open_CV
 
@@ -68,6 +68,12 @@ Basic stuff in MATLAB machine learning tools
 #### Functions 
 1 imds - image database tool
 2 bagOfFeatures
+
+## Hardware tools and methods
+
+### Stereo base
+
+### Lidar
 
 ### NVidia GPU 
 

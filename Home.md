@@ -31,9 +31,9 @@ Parameters that can be adjusted:
 
 ### Visual servoing
 
-### Image based visual servoing (IBVS)
+#### Image based visual servoing (IBVS)
 
-### Visp 
+#### Visp 
 C++ visual servoing library. Available in ROS (https://visp.inria.fr/)
 
 
@@ -42,7 +42,7 @@ Control calculations performed in 2D space to minimise computational load
 ## Software tools
 
 ### Open_CV
-
+Open CV is the most common library used for visual recognition
 
 ### ROS
 
@@ -70,10 +70,24 @@ Basic stuff in MATLAB machine learning tools
 2 bagOfFeatures
 
 ## Hardware tools and methods
+Depending on the end goal, different hardware could be used to achieve the best result
 
 ### Stereo base
+Two cameras on one common base. Produces a discrepancy map by measuring distances of primitives in 1 set of images from both cameras with overlapping FoVs. Good for obstacle avoidance in <100 m range. Visible spectrum cameras only work in daytime obviously.
+
+Can be used for 3D mapping
+
+Pros:
+- Simple system
+
+Cons:
+- Susceptible to lighting conditions
+- Shadows
+
 
 ### Lidar
+
+Works in many different conditions and at night. Produces accurate _point clouds_ for 3D mapping. Range is >100 m
 
 ### NVidia GPU 
 

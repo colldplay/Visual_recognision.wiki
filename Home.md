@@ -29,7 +29,7 @@ Parameters that can be adjusted:
 
 - Matlab scripts from UCLA lab: [UCLA_LAB_PST](https://github.com/JalaliLabUCLA/Image-feature-detection-using-Phase-Stretch-Transform)
 
-## Visual servoing
+### Visual servoing
 
 ### Image based visual servoing (IBVS)
 

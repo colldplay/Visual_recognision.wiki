@@ -73,7 +73,7 @@ Basic stuff in MATLAB machine learning tools
 Depending on the end goal, different hardware could be used to achieve the best result
 
 ### Stereo base
-Two cameras on one common base. Produces a discrepancy map by measuring distances of primitives in 1 set of images from both cameras with overlapping FoVs. Good for obstacle avoidance in <100 m range. Visible spectrum cameras only work in daytime obviously.
+Two cameras on one common base. Produces a discrepancy map by measuring distances of primitives in 1 set of images from both cameras with overlapping FoVs. Good for obstacle avoidance in _< 100 m_ range. Visible spectrum cameras only work in daytime obviously.
 
 Can be used for 3D mapping
 
@@ -87,7 +87,7 @@ Cons:
 
 ### Lidar
 
-Works in many different conditions and at night. Produces accurate _point clouds_ for 3D mapping. Range is >100 m
+Works in many different conditions and at night. Produces accurate _point clouds_ for 3D mapping. Range is _> 100 m_
 
 ### NVidia GPU 
 

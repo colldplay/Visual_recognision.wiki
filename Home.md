@@ -39,6 +39,10 @@ C++ visual servoing library. Available in ROS (https://visp.inria.fr/)
 
 Control calculations performed in 2D space to minimise computational load
 
+### Photogrammetry
+
+Turning 2D images (monocular camera) to 3D models by deriving the exacts positions of surface points by means of referencing parallel lines in the image. 
+
 ## Software tools
 
 ### Open_CV

@@ -41,7 +41,7 @@ Control calculations performed in 2D space to minimise computational load
 
 ### Photogrammetry
 
-Turning 2D images (monocular camera) to 3D models by deriving the exacts positions of surface points by means of referencing parallel lines in the image. 
+Turning 2D images (monocular camera) to 3D models by deriving the exacts positions of surface points by means of referencing parallel lines in the image. This is a purely software based solution (http://opendronemap.org/).
 
 ## Software tools
 

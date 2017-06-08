@@ -42,7 +42,9 @@ Control calculations performed in 2D space to minimise computational load
 ### Stereobase
 
 Can obtain DMs (discrepancy images) formed from comparing 2 images from 2 cameras on a base at a distance __b__ to determine distance __d__. Maximum distance __d__ distinguishable with a stereo base can be calculated from:
-`d = (b x f)/x`
+```equation
+d = (b x f)/x
+```
 where f - focal length of the camera, x - pixel size in mm (depends on camera matrix used)
  
 
